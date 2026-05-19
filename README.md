@@ -1,3 +1,10 @@
+> **Find out what interview questions top tech companies are actually asking.**
+> [LeakCode](https://leakcode.dev) consolidates 60,000+ real interview questions from 2,000+ companies. Data comes from 7 crowdsourced platforms including [1Point3Acres](https://leakcode.dev/blog/1point3acres-explained), LeetCode Discuss, Blind, Glassdoor, and Reddit. Free at [leakcode.dev](https://leakcode.dev).
+>
+> Popular pages: [Google](https://leakcode.dev/company/google) · [Amazon](https://leakcode.dev/company/amazon) · [Meta](https://leakcode.dev/company/meta) · [Stripe](https://leakcode.dev/company/stripe) · [Palantir](https://leakcode.dev/company/palantir) · [ByteDance](https://leakcode.dev/company/bytedance)
+
+---
+
 <h1 align="center">Tech Interview Handbook</h1>
 
 <div align="center">
